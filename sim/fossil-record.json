@@ -4724,7 +4724,26 @@
     "day": 250,
     "date": "2026-12-16",
     "close": 86.57,
-    "volume": 10361626,
+    "volume": 10460000,
+    "elevated": false,
+    "aliveEdges": [
+      "R1-COIN",
+      "R2-COIN",
+      "R5-COIN",
+      "COIN-CHAIN"
+    ],
+    "reinforcedEdges": [
+      "R2-COIN",
+      "R5-COIN",
+      "COIN-CHAIN"
+    ],
+    "events": []
+  },
+  {
+    "day": 251,
+    "date": "2026-12-17",
+    "close": 92.46,
+    "volume": 5132477,
     "elevated": false,
     "aliveEdges": [
       "R1-COIN",

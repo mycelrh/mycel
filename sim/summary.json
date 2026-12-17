@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:46:07.214Z",
+  "generatedAt": "2026-12-17T18:27:39.095Z",
   "seed": 1297695537,
   "params": {
     "TICKS_PER_DAY": 200,
@@ -11,8 +11,8 @@
   },
   "dataRange": {
     "from": "2025-12-17",
-    "to": "2026-12-16",
-    "tradingDays": 251
+    "to": "2026-12-17",
+    "tradingDays": 252
   },
   "liveConnections": 16,
   "baselineConnections": 12,
@@ -32,5 +32,5 @@
     "edge": "R1-COIN",
     "type": "GROW"
   },
-  "daysSinceFirstGrow": 226
+  "daysSinceFirstGrow": 227
 }
