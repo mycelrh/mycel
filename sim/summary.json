@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:27:39.095Z",
+  "generatedAt": "2026-12-18T18:08:20.318Z",
   "seed": 1297695537,
   "params": {
     "TICKS_PER_DAY": 200,
@@ -10,8 +10,8 @@
     "ROLLING_WINDOW": 20
   },
   "dataRange": {
-    "from": "2025-12-17",
-    "to": "2026-12-17",
+    "from": "2025-12-18",
+    "to": "2026-12-18",
     "tradingDays": 252
   },
   "liveConnections": 16,
@@ -24,13 +24,13 @@
     "COIN-CHAIN"
   ],
   "totalGrowEvents": 5,
-  "totalReinforceEvents": 4,
+  "totalReinforceEvents": 5,
   "totalPruneEvents": 1,
   "firstGrowEvent": {
-    "day": 24,
+    "day": 23,
     "date": "2026-01-23",
     "edge": "R1-COIN",
     "type": "GROW"
   },
-  "daysSinceFirstGrow": 227
+  "daysSinceFirstGrow": 228
 }
